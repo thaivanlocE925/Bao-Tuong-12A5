@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Báo tường lớp</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap');
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    gap: 20px; 
+    padding: 20px;
+}
+.title-text h1 {
+   margin: 0;
+    font-size: 5rem; 
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    /* Hiệu ứng phát sáng lan tỏa */
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.5), 0 0 20px rgba(255, 215, 0, 0.3);
+}
+.title-text p {
+    margin: 20px 0 0 0;
+    font-size: 2.5rem; 
+    font-weight: 600;
+    color: #FF8C00;
+    white-space: nowrap;
+    overflow: hidden; 
+    width: 0; 
+    animation: 
+        typing 3.5s steps(30, end) forwards,
+        blink-caret .75s step-end infinite; 
+}
+@keyframes typing {
+    from { width: 0 }
+    to { width: 100% }
+}
+    body {
+        scroll-behavior: smooth;
+        margin: 0;
+        padding: 0;
+        background-color: #fffaf0; 
+        font-family: 'Segoe UI', Arial, sans-serif;
+    }
+   header {
+    text-align: center;
+    padding: 180px 20px; 
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('anh-lop.jpg'); 
+    background-size: cover;
+    background-position: center 80%;
+    background-repeat: no-repeat;
+    color: white;
+}
+    nav {
+        background: linear-gradient(90deg, #d31027, #ea384d); 
+        padding: 12px 0;
+        box-shadow: 0 4px 12px rgba(211, 16, 39, 0.3);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+    nav ul {
+        display: flex;
+        justify-content: center;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+    nav ul li {
+        margin: 0 20px;
+    }
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        text-transform: uppercase;
+        font-size: 14px;
+        letter-spacing: 1px;
+        position: relative;
+        transition: 0.3s ease;
+    }
+    nav ul li a:hover {
+        color: #ffeb3b; 
+    }
+    nav ul li a::after {
+        content: '';
+        position: absolute;
+        width: 0;
+        height: 3px;
+        bottom: -5px;
+        left: 0;
+        background-color: #ffeb3b;
+        transition: width 0.3s ease;
+    }
+    nav ul li a:hover::after {
+        width: 100%;
+    }
+    text-align: center;
+main section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(211, 16, 39, 0.1);
+}
+main section h2 {
+    color: #d31027;
+    margin-top: 0;
+    border-bottom: 2px dashed #eee;
+    padding-bottom: 10px;
+}
+.intro-container {
+    display: flex;
+    align-items: center; 
+    gap: 40px; 
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+.intro-image {
+    flex: 45%;
+}
+.intro-image img {
+    width: 100%;
+    border-radius: 10px; 
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+.intro-image img:hover {
+    transform: scale(1.05);
+}
+.intro-content {
+    flex: 55%;
+    text-align: left; 
+}
+.intro-content h2 {
+    color: #d31027; 
+    margin-top: 0;
+    font-size: 2rem;
+}
+@media (max-width: 768px) {
+    .intro-container {
+        flex-direction: column; 
+    }
+    .intro-image, .intro-content {
+        flex: 100%;
+    }
+.reverse {
+    flex-direction: row-reverse; 
+    background-color: #fff9f9;
+}
+@media (max-width: 768px) {
+    .reverse {
+        flex-direction: column; 
+    }
+#hoc-tap .intro-container {
+    background-color: #f0f7ff; 
+    border-left: 5px solid #2a5298; 
+}
+footer {
+    background-color: #333; 
+    color: white;
+    padding: 60px 10% 20px;
+    margin-top: 50px;
+}
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    flex-wrap: wrap; 
+}
+.footer-info {
+    flex: 1;
+    min-width: 300px;
+}
+.footer-info h3 {
+    color: #ffeb3b;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+.footer-info p {
+    margin: 10px 0;
+    line-height: 1.6;
+}
+.footer-comment {
+    flex: 1;
+    min-width: 300px;
+}
+.footer-comment h3 {
+    color: #ffeb3b;
+    margin-bottom: 20px;
+}
+.footer-comment input, 
+.footer-comment textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 5px;
+    background: #444;
+    color: white;
+}
+.footer-comment button {
+    background: #d31027; 
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.footer-comment button:hover {
+    background: #ff4d4d;
+}
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #555;
+    font-size: 0.9rem;
+    opacity: 0.6;
+}
+</style>
+</head>
+<body>
+    <header id="trang-chu">
+    <div class="header-container">
+        <div class="title-text">
+            <h1>BÁO TƯỜNG LỚP 12A5</h1>
+            <div style="display: flex; justify-content: center;">
+            <p>Thanh xuân dưới mái trường</p>
+        </div>
+    </div>
+</header>
+    <nav>
+    <ul>
+        <li><a href="#trang-chu">Trang chủ</a></li>
+        <li><a href="#gioi-thieu">Giới thiệu lớp</a></li>
+        <li><a href="#ky-niem">Kỷ niệm</a></li>
+        <li><a href="#goc-hoc-tap">Góc học tập</a></li>
+        <li><a href="#lien-he">Liên hệ</a></li>
+    </ul>
+</nav>
+    <main>
+    <section id="gioi-thieu">
+    <div class="intro-container">
+        <div class="intro-image">
+            <img src="phan-gioi-thieu.jpg" alt="Tập thể lớp 12A5">
+        </div>
+        <div class="intro-content">
+            <h2>Giới thiệu lớp</h2>
+            <p>12A5 không chỉ là một tên lớp, đó là một gia đình gồm 44 thành viên – 44 mảnh ghép cá tính khác nhau nhưng cùng chung một nhịp đập. Dưới mái nhà chung này, chúng mình đã cùng nhau đi qua những ngày nắng gắt của mùa hè, những buổi ôn thi miệt mài và cả những tiếng cười giòn giã sau mỗi giờ tan học. Đoàn kết là sức mạnh, và yêu thương là sợi dây gắn kết chúng mình lại với nhau.</p>
+        </div>
+    </div>
+<section id="ky-niem">
+    <div class="intro-container reverse"> <div class="intro-content">
+            <h2>Kỷ niệm đáng nhớ</h2>
+            <p>Nhớ những buổi chiều cả lớp ở lại tập văn nghệ đến tối muộn, những lần tranh cãi quyết liệt về vũ đạo để rồi cuối cùng vỡ òa hạnh phúc khi đạt giải. Hay những giây phút hò hét khản đặc cổ họng để cổ vũ cho đội bóng đá của lớp dưới cái nắng chói chang.</p>
+        </div>
+        <div class="intro-image">
+            <img src="ky-niem.jpg" alt="Kỷ niệm lớp">
+        </div>
+    </div>
+</section>
+   <section id="goc-hoc-tap">
+    <div class="intro-container"> <div class="intro-image">
+            <img src="goc-hoc-tap.jpg" alt="Góc học tập 12A5">
+        </div>
+        <div class="intro-content">
+            <h2>Góc học tập</h2>
+            <p>Kỷ niệm đâu chỉ là những chuyến đi, đó còn là những 'ổ bánh mì' ăn vội trước giờ vào lớp, là tập đề cương chuyền tay nhau, là những giờ kiểm tra căng thẳng nhưng đầy tinh thần 'tương thân tương ái'. Góc lớp quen thuộc ấy đã chứng kiến biết bao giọt mồ hôi và cả những ước mơ đang dần thành hình.</p>
+        </div>
+    </div>
+</section>
+    <section id="lien-he">
+        <h2>Lời nhắn</h2>
+        <p>Nhớ dáng vẻ nghiêm khắc nhưng đầy tâm huyết của thầy cô trên bục giảng. Những bài học không chỉ nằm trong sách vở mà còn là cách làm người, là sự bao dung khi chúng mình mắc lỗi. 12A5 biết ơn vì đã được là học trò của những người lái đò tận tâm nhất.</p>
+    </section>
+</main>
+</footer>
+<footer id="lien-he">
+    <div class="footer-container">
+        <div class="footer-info">
+            <h3>LIÊN HỆ VỚI 12A5</h3>
+            <p><strong>Địa chỉ:</strong> Trường THPT SỐ 1 PHÙ CÁT , Lớp 12A5</p>
+            <p><strong>Email:</strong> thanhxuan12a5@gmail.com</p>
+            <p><strong>Điện thoại:</strong> 0123.456.789</p>
+        </div>
+        <div class="footer-comment">
+            <h3>GỬI LỜI CHÚC</h3>
+            <form>
+                <input type="text" placeholder="Tên của bạn..." required>
+                <textarea placeholder="Lời nhắn gửi tới lớp..." rows="3"></textarea>
+                <button type="submit">Gửi lời chúc</button>
+            </form>
+        </div>
+    </div>
+</footer>
+ <footer style="background-color: #333; color: white; text-align: center; padding: 20px 0; margin-top: 50px; border-top: 5px solid #ff4d4d;">
+    <p style="margin: 0;">© 2025 - Báo tường điện tử lớp 12A5</p>
+    <p style="font-size: 0.8em; margin-top: 5px; color: #bbb;">Thiết kế bởi Nhóm 1(Tổ 4) - Đoàn kết là sức mạnh</p>
+</footer>
+</body>
+</html>
